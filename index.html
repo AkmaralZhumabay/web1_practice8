@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Practice Task 8 - jQuery </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="main">
+    <header>
+        <h1> jQuery Interactive Playground </h1>
+        <p> Practice selectors, events, effects and animations. </p>
+    </header>
+
+    <div class="content">
+        <section class="controls">
+            <h2> Controls </h2>
+
+            <button id="btnShow"> Show Box </button>
+            <button id="btnHide"> Hide Box </button>
+            <button id="btnText"> Change Text </button>
+            <button id="btnStyle"> Change Style </button>
+            <button id="btnReset"> Reset Style </button>
+            <button id="btnAnimate"> Animate Box </button>
+
+            <h3> Effects </h3>
+            <button id="btnFade"> Fade Photo </button>
+            <button id="btnSlide"> Slide Panel </button>
+            <button id="btnChain"> Chain Effects </button>
+
+            <h3> Hover Event </h3>
+            <button id="btnHover"> Hover Over Me </button>
+
+            <h3> Bonus Features </h3>
+            <label for="userInput"> Type something: </label>
+            <input type="text" id="userInput" placeholder="Enter text">
+
+            <button id="btnAdd"> Add New Item </button>
+        </section>
+
+        <section class="results">
+            <h2> Interactive Area </h2>
+
+            <p id="message"> Hello! Try clicking the buttons. </p>
+
+            <div class="animation-area">
+                <div id="box"> Box </div>
+            </div>
+
+            <h3> Fade Effect </h3>
+            <img id="photo" src="images/image.jpg" alt="My avatar">
+
+            <h3> Slide Effect </h3>
+            <div id="panel"> This panel can slide up and down! </div>
+
+            <h3> Live Text </h3>
+            <p id="liveText"> Your text will appear here. </p>
+
+            <h3> Dynamic Items </h3>
+            <ul id="itemList"></ul>
+        </section>
+    </div>
+
+    <footer>
+        <p> Created by Akmaral Zhumabay SE-2517 </p>
+    </footer>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
